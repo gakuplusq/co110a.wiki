@@ -1,5 +1,5 @@
 ## Mult
-'''
+```
 M[2] = 0;
 int j = M[1];
 (LOOP)
@@ -10,9 +10,9 @@ int j = M[1];
     M[1] = M[1] - 1;
     j = M[1];
  goto LOOP
-'''
+```
 ## Fill
-'''
+```
 //input 24576  
 //screen 16384 ~ 24576   8192
 //JEQ if out = 0 jump
@@ -47,4 +47,4 @@ A = D + A
 M = 0
 @16
 0;JMP
-'''
+```
