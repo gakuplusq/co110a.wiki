@@ -1,4 +1,4 @@
-### 1.HalfAdder 
+## HalfAdder 
 ```
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
@@ -21,7 +21,7 @@ CHIP HalfAdder {
 }
 
 ```
-### 2.FullAdder
+## FullAdder
 ```
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
@@ -49,7 +49,7 @@ CHIP FullAdder {
 }
 
 ```
-### 3.Add16
+## Add16
 ```
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
@@ -87,7 +87,7 @@ CHIP Add16 {
 }
 
 ```
-### Inc16
+## Inc16
 ```
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
