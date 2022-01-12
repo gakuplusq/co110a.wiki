@@ -1,4 +1,4 @@
-# And
+## And
 
 ```
 /**
@@ -18,7 +18,7 @@ CHIP And {
 }
 ```
 
-# Not
+## Not
 
 ```
 /**
@@ -36,7 +36,7 @@ CHIP Not {
 }
 ```
 
-# Or
+## Or
 
 ```
 /**
@@ -57,7 +57,7 @@ CHIP Or {
 }
 ```
 
-# Xor
+## Xor
 
 ```
 /**
@@ -80,7 +80,7 @@ CHIP Xor {
 }
 ```
 
-# Mux
+## Mux
 
 ```
 /** 
@@ -105,7 +105,7 @@ CHIP Mux {
 }
 ```
 
-# DMux
+## DMux
 
 ```
 /**
@@ -125,7 +125,7 @@ CHIP DMux {
     And(a=in,b=sel,out=b);
 }
 ```
-# And16
+## And16
 
 ```
 CHIP And16 {
@@ -154,7 +154,7 @@ CHIP And16 {
 }
 ```
 
-# Not16
+## Not16
 
 ```
 CHIP Not16 {
@@ -182,7 +182,7 @@ CHIP Not16 {
 }
 ```
 
-# Or16
+## Or16
 
 ```
 CHIP Or16 {
@@ -211,7 +211,7 @@ CHIP Or16 {
 }
 ```
 
-# Mux16
+## Mux16
 
 ```
 CHIP Mux16 {
@@ -239,7 +239,7 @@ CHIP Mux16 {
 }
 ```
 
-# Or8Way
+## Or8Way
 
 ```
 CHIP Or8Way {
@@ -260,7 +260,7 @@ CHIP Or8Way {
 }
 ```
 
-# Mux4Way16
+## Mux4Way16
 
 ```
 CHIP Mux4Way16 {
@@ -279,7 +279,7 @@ CHIP Mux4Way16 {
 }
 ```
 
-# Mux8Way16
+## Mux8Way16
 
 ```
 CHIP Mux8Way16 {
@@ -297,7 +297,7 @@ CHIP Mux8Way16 {
 }
 ```
 
-# DMux4Way
+## DMux4Way
 
 ```
 CHIP DMux4Way {
@@ -311,7 +311,7 @@ CHIP DMux4Way {
     DMux(in=cd, sel=sel[0], a=c, b=d);
 ```
 
-# DMux8Way
+## DMux8Way
 
 ```
 CHIP DMux8Way {
@@ -328,5 +328,5 @@ CHIP DMux8Way {
   
     
 ```
-# 七段顯示器
+## 七段顯示器
 ![](https://github.com/gakuplusq/co110a/blob/master/%E4%B8%83%E6%AE%B5.png)
