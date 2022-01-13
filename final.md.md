@@ -10,8 +10,9 @@
 >* 將波紋進位加法器改成前瞻進位加法器
 ### 波紋加法器
 在執行加法運算時必須等上一級的進位輸出產生後才能繼續運算下去
-
+![波紋加法器](https://github.com/gakuplusq/co110a/blob/master/RCA.png)
 ### 前瞻加法器
+經兩個邏輯閘延遲即可得到所有的iC，再經三個邏輯閘延遲可得到iS進而得到運算結果。
 ![前瞻加法器](https://github.com/gakuplusq/co110a/blob/master/CLA.png)
 ## 參考資料 
 1. [如何設計電腦 -- 還有讓電腦變快的那些方法](https://www.slideshare.net/ccckmit/ss-85466673)
