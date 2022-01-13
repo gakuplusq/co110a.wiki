@@ -12,7 +12,7 @@
 在執行加法運算時必須等上一級的進位輸出產生後才能繼續運算下去
 
 ### 前瞻加法器
-![前瞻加法器](CLA.png)
+![前瞻加法器](https://github.com/gakuplusq/co110a/blob/master/CLA.png)
 ## 參考資料 
 1. [如何設計電腦 -- 還有讓電腦變快的那些方法](https://www.slideshare.net/ccckmit/ss-85466673)
 2. [加法器](https://zh.wikipedia.org/wiki/%E5%8A%A0%E6%B3%95%E5%99%A8)
