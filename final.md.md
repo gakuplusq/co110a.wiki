@@ -7,7 +7,9 @@
 
 >* 電路中加入浮點數
 
->* 將
+>* 將波紋進位加法器改成前瞻進位加法器
 
 ## 參考資料 
 [如何設計電腦 -- 還有讓電腦變快的那些方法](https://www.slideshare.net/ccckmit/ss-85466673)
+[加法器](https://zh.wikipedia.org/wiki/%E5%8A%A0%E6%B3%95%E5%99%A8)
+[前瞻加法器(CLA)設計之數位乘法器](http://nfudee.nfu.edu.tw/ezfiles/43/1043/img/326/dc7.pdf)
