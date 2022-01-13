@@ -18,7 +18,7 @@
 1. [如何設計電腦 -- 還有讓電腦變快的那些方法](https://www.slideshare.net/ccckmit/ss-85466673)
 2. [加法器](https://zh.wikipedia.org/wiki/%E5%8A%A0%E6%B3%95%E5%99%A8)
 3. [前瞻加法器(CLA)設計之數位乘法器](http://nfudee.nfu.edu.tw/ezfiles/43/1043/img/326/dc7.pdf)\
-
+4. [计组复习（一）：乘法器，除法器与浮点加法器](https://blog.csdn.net/weixin_44176696/article/details/112392759)
 ## 心得報告
 對於現代人而言，
 電腦已成為了深活中不可或缺的一部分，
