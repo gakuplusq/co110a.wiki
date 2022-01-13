@@ -16,6 +16,7 @@
 ## CPU指令集
 >* 顧名思義，指令集就是許多指令的集合，而CPU指令集就是代表那個CPU可讀懂得指令的集合
 >* 可以把它分類為兩種:RISC和CISC，兩者的差別如圖
+
 ![](https://i1.wp.com/i.imgur.com/MRoAUvr.png?w=700&ssl=1)
 
 ## 參考資料 
