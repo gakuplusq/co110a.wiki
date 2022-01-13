@@ -17,4 +17,7 @@
 ## 參考資料 
 1. [如何設計電腦 -- 還有讓電腦變快的那些方法](https://www.slideshare.net/ccckmit/ss-85466673)
 2. [加法器](https://zh.wikipedia.org/wiki/%E5%8A%A0%E6%B3%95%E5%99%A8)
-3. [前瞻加法器(CLA)設計之數位乘法器](http://nfudee.nfu.edu.tw/ezfiles/43/1043/img/326/dc7.pdf)
+3. [前瞻加法器(CLA)設計之數位乘法器](http://nfudee.nfu.edu.tw/ezfiles/43/1043/img/326/dc7.pdf)\
+
+## 心得報告
+對於現代人而言，電腦已成為了深活中不可或缺的一部分，許多人使用電腦的原因也是因他強大的運算能力，所以提升電腦的效能與速度也成了許多人所重視的問題；我根據這學期所學到的知識
